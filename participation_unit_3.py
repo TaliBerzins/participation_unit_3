@@ -11,4 +11,22 @@ adjective_choice = adjective_phrase.pop(random.randint(0,len(adjective_phrase)-1
 
 
 #Printing the choice 
-print(f'Your knights name is  {adjective_choice} {name_choice}')
+print(f'Your knights name is {adjective_choice} {name_choice}')
+#Last block to print it multiple times
+
+name_choice = first_name.pop(random.randint(0,len(first_name)-1)).title()
+adjective_choice = adjective_phrase.pop(random.randint(0,len(adjective_phrase)-1)).title()
+print(f'Your knights name is {adjective_choice} {name_choice}')
+
+name_choice = first_name.pop(random.randint(0,len(first_name)-1)).title()
+adjective_choice = adjective_phrase.pop(random.randint(0,len(adjective_phrase)-1)).title()
+print(f'Your knights name is {adjective_choice} {name_choice}')
+
+name_choice = first_name.pop(random.randint(0,len(first_name)-1)).title()
+adjective_choice = adjective_phrase.pop(random.randint(0,len(adjective_phrase)-1)).title()
+print(f'Your knights name is {adjective_choice} {name_choice}')
+
+name_choice = first_name.pop(random.randint(0,len(first_name)-1)).title()
+adjective_choice = adjective_phrase.pop(random.randint(0,len(adjective_phrase)-1)).title()
+print(f'Your knights name is {adjective_choice} {name_choice}')
+
