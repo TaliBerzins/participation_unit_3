@@ -1,16 +1,14 @@
 import random
-list1: int = [1, 2, 3, 4, 5, 6, 7]
-print(random.choice(list1))
+
 
 #Creating two lists, one for first name and another for adjective
 adjective_phrase = ['the rich', 'the pale', 'the agile', 'the heroic', 'the mighty', 'the brave']
 first_name = ['limbaugh', 'horace', 'sinclair', 'opert' 'dunlift' 'carbigian']
 
 #Selecting the choices for each list
-something_choice = random.choice(first_name).title()
-adjective_choice = random.choice(adjective_phrase).title()
+name_choice = first_name.pop(random.randint(0,len(first_name)-1)).title()
+adjective_choice = adjective_phrase.pop(random.randint(0,len(adjective_phrase)-1)).title()
 
 
 #Printing the choice 
-print(f'Your {adjective_choice} {something_choice}')
-print("hello")
+print(f'Your knights name is  {adjective_choice} {name_choice}')
